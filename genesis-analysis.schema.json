@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Genesis Analysis",
+  "type": "object",
+  "required": [
+    "domain",
+    "system",
+    "purpose",
+    "variables",
+    "hypotheses",
+    "predictions",
+    "falsification_tests",
+    "uncertainties",
+    "evidence_needed",
+    "status"
+  ],
+  "properties": {
+    "domain": {
+      "type": "string"
+    },
+    "system": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "demonstration",
+        "draft",
+        "under_review",
+        "validated",
+        "revised",
+        "archived"
+      ]
+    },
+    "variables": {
+      "type": "object",
+      "required": [
+        "S",
+        "P",
+        "D",
+        "R",
+        "T",
+        "F",
+        "I",
+        "C",
+        "B",
+        "Re",
+        "M",
+        "E"
+      ],
+      "properties": {
+        "S": {
+          "type": "string"
+        },
+        "P": {
+          "type": "string"
+        },
+        "D": {
+          "type": "string"
+        },
+        "R": {
+          "type": "string"
+        },
+        "T": {
+          "type": "string"
+        },
+        "F": {
+          "type": "string"
+        },
+        "I": {
+          "type": "string"
+        },
+        "C": {
+          "type": "string"
+        },
+        "B": {
+          "type": "string"
+        },
+        "Re": {
+          "type": "string"
+        },
+        "M": {
+          "type": "string"
+        },
+        "E": {
+          "type": "string"
+        }
+      }
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "predictions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "falsification_tests": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "uncertainties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_needed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,36 @@
+{
+  "domain": "Education",
+  "system": "A classroom learning process",
+  "purpose": "Build transferable understanding",
+  "status": "demonstration",
+  "variables": {
+    "S": "Classroom learning process",
+    "P": "Transferable understanding",
+    "D": "Memorization vs reconstruction",
+    "R": "Teacher, student, task, feedback",
+    "T": "Learning over time",
+    "F": "Assessment and correction",
+    "I": "Core concept retained across contexts",
+    "C": "Time, curriculum, prior knowledge",
+    "B": "Student cannot reconstruct concept independently",
+    "Re": "Student explains and applies idea in new context",
+    "M": "Transfer task performance",
+    "E": "Assessment results and learning observations"
+  },
+  "hypotheses": [
+    "Reconstruction-based instruction improves transfer."
+  ],
+  "predictions": [
+    "Students who rebuild explanations will perform better on novel tasks."
+  ],
+  "falsification_tests": [
+    "If memorization-only instruction performs equally well on delayed transfer, this claim weakens."
+  ],
+  "uncertainties": [
+    "Effects may vary by age, topic, and assessment design."
+  ],
+  "evidence_needed": [
+    "Controlled learning studies",
+    "Delayed transfer assessments"
+  ]
+}

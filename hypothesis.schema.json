@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Genesis Hypothesis",
+  "type": "object",
+  "required": [
+    "claim",
+    "prediction",
+    "falsification_test",
+    "evidence_needed"
+  ],
+  "properties": {
+    "claim": {
+      "type": "string"
+    },
+    "prediction": {
+      "type": "string"
+    },
+    "falsification_test": {
+      "type": "string"
+    },
+    "evidence_needed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

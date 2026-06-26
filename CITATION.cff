@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the Genesis Research Engine, please cite it using this metadata."
+title: "Genesis Research Engine"
+version: "1.0-final-candidate"
+date-released: "2026-06-26"
+authors:
+  - name: "3m3r1ta™"
+    alias: "Emerita"
+abstract: "A structured open research project for cross-domain analysis, falsifiable methodologies, adaptive systems, structured reasoning, and collaborative scientific exploration."
+keywords:
+  - adaptive systems
+  - cross-domain analysis
+  - falsification
+  - structured outputs
+  - research methods
+  - systems thinking
+license: "MIT AND CC-BY-4.0"
+repository-code: "https://github.com/3m3r1ta/Genesis-Research-Engine"
